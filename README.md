@@ -8,6 +8,7 @@ Real-time motor health monitoring and predictive maintenance prototype combining
 - **Visualization:** Interactive dashboard and simulation trend graphs.
 
 ## Project Structure
+```text
 Motor_maintenance/
 ├── motor_dashboard.py
 ├── motor_simulation.py
