@@ -24,12 +24,3 @@ Motor_maintenance/
 ## Setup & Run
 py -m pip install -r requirements.txt
 py -m streamlit run motor_dashboard.py
-
-## Screenshots
-| Normal State | Abnormal State | Fault State |
-| :---: | :---: | :---: |
-| ![Motor Normal](screenshots/motor_normal.png) | ![Motor Abnormal](screenshots/motor_abnormal.png) | ![Motor Fault](screenshots/motor_fault.png) |
-
-| Simulation Graph | Wokwi Simulation |
-| :---: | :---: |
-| ![Simulation Graph](screenshots/simulation_graph.png) | ![Wokwi Simulation](screenshots/wokwi_simulation.png) |
